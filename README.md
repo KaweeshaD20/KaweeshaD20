@@ -33,6 +33,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| 🚌 [**Mahinda Express**](https://github.com/Pinidu557/MahindaExpress-Smart-Bus-Booking-and-Management-System) | Smart bus booking and management system (team project) | Web |
 | 🌾 [**AgriConnect**](https://github.com/KaweeshaD20/AgriConnect-Group154) | Android app with buyer, farmer and delivery rider workflows (group project) | JavaScript |
 | 🏫 [**Smart Campus**](https://github.com/justtnikiyaa/it3030-paf-2026-smart-campus-group02) | University group project | JavaScript |
 
