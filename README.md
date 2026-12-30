@@ -1,16 +1,47 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**KaweeshaD20/KaweeshaD20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Kaweesha%20Dewranga&fontSize=44&fontColor=ffffff&animation=fadeIn" width="100%" alt="Kaweesha Dewranga" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2575FC&center=true&vCenter=true&width=520&lines=IT+Undergraduate+at+SLIIT;Aspiring+Full-Stack+Developer;Open+to+Internship+Opportunities" alt="Typing intro" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaweeshadewranga05@gmail.com)
+
+</div>
+
+## 👨‍💻 About Me
+
+- 🎓 3rd-year **BSc (Hons) in Information Technology** undergraduate at **SLIIT**
+- 🌱 Currently learning the **MERN stack**
+- 💼 Looking for a **software engineering internship**
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Working with**
+
+<img src="https://skillicons.dev/icons?i=js,androidstudio,git,github" alt="JavaScript, Android Studio, Git, GitHub" />
+
+**Learning**
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MongoDB, Express, React, Node.js" />
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 🌾 [**AgriConnect**](https://github.com/KaweeshaD20/AgriConnect-Group154) | Android app with buyer, farmer and delivery rider workflows (group project) | JavaScript |
+| 🏫 [**Smart Campus**](https://github.com/justtnikiyaa/it3030-paf-2026-smart-campus-group02) | University group project | JavaScript |
+
+<div align="center">
+
+### 🤝 Let's Connect
+
+*I'm always happy to learn, collaborate and take on new challenges.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=110&section=footer" width="100%" alt="" />
+
+</div>
